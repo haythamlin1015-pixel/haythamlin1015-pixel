@@ -7,7 +7,7 @@
 ## 👤 About Me
 
 XJTLU · MRS  
-Only beautiful airplanes fly well. — [Andrei Tupolev](https://en.mai.ru/media/news/detail.php?ID=120196)
+Only beautiful airplanes fly well. — [Andrei Tupolev]
 
 ---
 
