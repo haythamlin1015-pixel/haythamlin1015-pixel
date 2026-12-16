@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./banner.png" alt="Leslie Lin · Computer vision and engineering. White and gold flowers on a sky-blue background." width="100%">
+  <img src="./banner.png" alt="Leslie Lin · Computer vision and engineering. White and gold flowers on a warm ivory background with a sky-blue medallion." width="100%">
 </p>
 
 <p align="center">
@@ -25,6 +25,9 @@ I work with microscopy videos to study how to track individual *C. elegans* when
 [![Python](https://img.shields.io/badge/Python-243957?style=flat-square&logo=python&logoColor=F4C55E)](https://www.python.org/)
 [![PyTorch](https://img.shields.io/badge/PyTorch-526442?style=flat-square&logo=pytorch&logoColor=FFF5D9)](https://pytorch.org/)
 [![OpenCV](https://img.shields.io/badge/OpenCV-243957?style=flat-square&logo=opencv&logoColor=8DB2EC)](https://opencv.org/)
+[![Ultralytics YOLO](https://img.shields.io/badge/Ultralytics%20YOLO-243957?style=flat-square)](https://github.com/ultralytics/ultralytics)
+[![CoTracker3](https://img.shields.io/badge/CoTracker3-526442?style=flat-square)](https://github.com/facebookresearch/co-tracker)
+[![TrackEval](https://img.shields.io/badge/TrackEval-243957?style=flat-square)](https://github.com/JonathonLuiten/TrackEval)
 [![CVAT](https://img.shields.io/badge/CVAT-526442?style=flat-square)](https://www.cvat.ai/)
 
 <p align="center"><img src="./floral-divider.png" alt="" width="100%"></p>
