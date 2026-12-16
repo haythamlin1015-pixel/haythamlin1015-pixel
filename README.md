@@ -7,7 +7,7 @@
 ## 👤 About Me
 
 XJTLU · MRS  
-Only beautiful airplanes fly well.
+Only beautiful airplanes fly well. — [Andrei Tupolev](https://en.mai.ru/media/news/detail.php?ID=120196)
 
 ---
 
@@ -33,7 +33,7 @@ Only beautiful airplanes fly well.
 | [C. elegans Identity Tracking](https://github.com/haythamlin1015-pixel/Elegans-annotations) | Tracks individual worms through overlaps in microscopy videos and provides annotated datasets for evaluation. | YOLO, CoTracker3, CVAT, TrackEval |
 | [Fastener Defect Detection](https://github.com/haythamlin1015-pixel/Industrial-defect-detection) | Uses PatchCore to inspect metal fasteners and evaluates how lighting, rotation, and product changes affect detection. | Python, PyTorch, anomalib, OpenCV |
 | [Lightweight Support Bracket](https://github.com/haythamlin1015-pixel/xjtlumec203-assignment) | Designs a lightweight, 3D-printed ABS bracket for static loading and vibration tests. | SOLIDWORKS, CAD, 3D printing |
-| [笑傲江湖互动小说 · The Smiling, Proud Wanderer](https://github.com/haythamlin1015-pixel/xiaoaojianghu-interactive-novel) | 中文武侠互动小说试玩，包含序章至第三章。 | 网页互动叙事 |
+| [笑傲江湖互动小说 · The Smiling, Proud Wanderer](https://github.com/haythamlin1015-pixel/xiaoaojianghu-interactive-novel) | A Chinese-language wuxia visual novel demo, from the prologue through Chapter 3. | Browser-based Interactive Fiction |
 
 ---
 
