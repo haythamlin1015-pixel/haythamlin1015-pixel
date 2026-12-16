@@ -2,18 +2,12 @@
 
 <img src="./profile_banner.png" alt="Leslie Lin · Computer vision and engineering. White and gold flowers on a sky-blue background." width="680">
 
-**XJTLU · MRS**  
-**Only beautiful airplanes fly well.**
-
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/haythamlin1015-pixel)
-
 </div>
-
----
 
 ## 👤 About Me
 
-- I work on computer vision for microscopy and industrial inspection, and design mechanical parts in SOLIDWORKS.
+XJTLU · MRS  
+Only beautiful airplanes fly well.
 
 ---
 
