@@ -31,8 +31,9 @@ Only beautiful airplanes fly well.
 | Project | Description | Tech Stack |
 | --- | --- | --- |
 | [C. elegans Identity Tracking](https://github.com/haythamlin1015-pixel/Elegans-annotations) | Tracks individual worms through overlaps in microscopy videos and provides annotated datasets for evaluation. | YOLO, CoTracker3, CVAT, TrackEval |
-| [Fastener Defect Detection](https://github.com/haythamlin1015-pixel/Industrial-defect-detection) 🔒 | Uses PatchCore to inspect metal fasteners and evaluates how lighting, rotation, and product changes affect detection. | Python, PyTorch, anomalib, OpenCV |
+| [Fastener Defect Detection](https://github.com/haythamlin1015-pixel/Industrial-defect-detection) | Uses PatchCore to inspect metal fasteners and evaluates how lighting, rotation, and product changes affect detection. | Python, PyTorch, anomalib, OpenCV |
 | [Lightweight Support Bracket](https://github.com/haythamlin1015-pixel/xjtlumec203-assignment) 🔒 | Designs a lightweight, 3D-printed ABS bracket for static loading and vibration tests. | SOLIDWORKS, CAD, 3D printing |
+| [笑傲江湖互动小说 · The Smiling, Proud Wanderer](https://github.com/haythamlin1015-pixel/xiaoaojianghu-interactive-novel) | 中文武侠互动小说试玩，包含序章至第三章。 | 网页互动叙事 |
 
 <sub>🔒 Repository access is restricted.</sub>
 
