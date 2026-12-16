@@ -1,26 +1,19 @@
 <p align="center">
-  <img src="./banner.png" alt="Leslie Lin · Computer vision and engineering. White and gold flowers on a sky-blue background." width="100%">
+  <img src="./profile_banner.png" alt="Leslie Lin · Computer vision and engineering. White and gold flowers on a sky-blue background." width="680">
 </p>
 
 <p align="center">
-  <a href="#featured-project">Featured project</a> · <a href="#research-focus">Research focus</a> · <a href="#tools">Tools</a>
+  <strong>XJTLU · MRS · 2024 Cohort</strong><br>
+  <strong>Only beautiful airplanes fly well.</strong>
 </p>
 
-## Featured project
+<p align="center"><img src="./floral_divider.png" width="680" alt=""></p>
 
-### [C. elegans Microscopy Annotation Dataset](https://github.com/haythamlin1015-pixel/Elegans-annotations)
+## About
 
-I work with microscopy videos to study how to track individual *C. elegans* when they overlap. The dataset includes annotations for detection, instance segmentation, and tracking.
+I work with microscopy videos to track individual <i>C. elegans</i>, including when they overlap. My current work covers detection, instance segmentation, and tracking evaluation.
 
-[Dataset files](https://github.com/haythamlin1015-pixel/Elegans-annotations#dataset-contents) · [Visual examples](https://github.com/haythamlin1015-pixel/Elegans-annotations#visual-examples) · [Scope and limitations](https://github.com/haythamlin1015-pixel/Elegans-annotations#scope-and-limitations)
-
-## Research focus
-
-- **Multi-object tracking** — Follow the same worm across frames, including through overlaps.
-- **Instance segmentation** — Trace each worm separately in microscopy images.
-- **Evaluation** — Compare track identities against annotated trajectories.
-
-## Tools
+## Tech Stack
 
 [![Python](https://img.shields.io/badge/Python-243957?style=flat-square&logo=python&logoColor=F4C55E)](https://www.python.org/)
 [![PyTorch](https://img.shields.io/badge/PyTorch-526442?style=flat-square&logo=pytorch&logoColor=FFF5D9)](https://pytorch.org/)
@@ -31,5 +24,10 @@ I work with microscopy videos to study how to track individual *C. elegans* when
 [![CVAT](https://img.shields.io/badge/CVAT-526442?style=flat-square)](https://www.cvat.ai/)
 [![SOLIDWORKS](https://img.shields.io/badge/SOLIDWORKS-243957?style=flat-square)](https://www.solidworks.com/)
 
-<p align="center"><img src="./floral-divider.png" alt="" width="100%"></p>
+## Projects
 
+| Project | Focus | Tools |
+| --- | --- | --- |
+| [C. elegans Dataset](https://github.com/haythamlin1015-pixel/Elegans-annotations) | Microscopy annotations for detection, segmentation, and multi-object tracking | YOLO · CVAT · TrackEval |
+
+[Data](https://github.com/haythamlin1015-pixel/Elegans-annotations#dataset-contents) · [Examples](https://github.com/haythamlin1015-pixel/Elegans-annotations#visual-examples) · [Scope](https://github.com/haythamlin1015-pixel/Elegans-annotations#scope-and-limitations)
